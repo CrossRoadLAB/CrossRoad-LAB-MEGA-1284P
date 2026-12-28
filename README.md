@@ -163,8 +163,6 @@ The board has two layers and measures 91.4 × 50.8 mm.
 | :--- | :--- |
 | [`PCB/Gerber_CrossRoad_LAB_MEGA_1284P_Rev1.5.zip`](PCB/Gerber_CrossRoad_LAB_MEGA_1284P_Rev1.5.zip) | Gerber and drill files, ready for production |
 | [`PCB/BOM_CrossRoad_LAB_MEGA_1284P_Rev1.5.csv`](PCB/BOM_CrossRoad_LAB_MEGA_1284P_Rev1.5.csv) | Bill of materials with LCSC part numbers |
-| [`docs/3d/CrossRoad_LAB_MEGA_1284P_Rev1.5.glb`](docs/3d/CrossRoad_LAB_MEGA_1284P_Rev1.5.glb) | Detailed 3D model with textures |
-| [`docs/3d/CrossRoad_LAB_MEGA_1284P_Rev1.5.step`](docs/3d/CrossRoad_LAB_MEGA_1284P_Rev1.5.step) | CAD model for enclosure design |
 
 The 3D models were generated from the Gerber files. In the STEP file the board outline and holes are exact, while components are simplified volumes. Check the dimensions of your parts before manufacturing an enclosure.
 
